@@ -40,11 +40,11 @@ El método propuesto se compone de los siguientes pasos:
 
 1. Recuperar documentos de patente en los siguientes buscadores de patentes.
 
-Google Patents https://www.google.es/advanced_patent_search
+   * Google Patents https://www.google.es/advanced_patent_search
 
-The Lens https://www.lens.org/lens/
+   * The Lens https://www.lens.org/lens/
 
-Espacenet Patent Search https://worldwide.espacenet.com/advancedSearch?locale=en_EP
+   * Espacenet Patent Search https://worldwide.espacenet.com/advancedSearch?locale=en_EP
 
 # Principales oficinas nacionales de Propiedad Intelectual (PI)
 
