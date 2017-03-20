@@ -75,3 +75,8 @@ Description: Reading notes from the full text of Software Patents, 2nd Ed. (Stob
 Guidelines for Examination in the European Patent Office
 
 http://www.epo.org/law-practice/legal-texts/guidelines.html
+
+# Material de la Oficina de Patentes Japonesa
+
+Examination Guidelines for Patent and Utility Model in Japan
+https://www.jpo.go.jp/tetuzuki_e/t_tokkyo_e/1312-002_e.htm
