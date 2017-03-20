@@ -77,6 +77,7 @@ Guidelines for Examination in the European Patent Office
 http://www.epo.org/law-practice/legal-texts/guidelines.html
 
 # Material de la Oficina de Patentes Japonesa
+https://www.jpo.go.jp/english/ip-rights/laws/examination/index.html
 
 * Outline of the Examination Guidelines for Patent and Utility Model [Last updated 27 January 2017]
 https://www.jpo.go.jp/tetuzuki_e/t_tokkyo_e/pdf/outline_guideline_patents/outline.pdf
