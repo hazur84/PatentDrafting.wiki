@@ -78,5 +78,15 @@ http://www.epo.org/law-practice/legal-texts/guidelines.html
 
 # Material de la Oficina de Patentes Japonesa
 
-Examination Guidelines for Patent and Utility Model in Japan
-https://www.jpo.go.jp/tetuzuki_e/t_tokkyo_e/1312-002_e.htm
+* Outline of the Examination Guidelines for Patent and Utility Model [Last updated 27 January 2017]
+https://www.jpo.go.jp/tetuzuki_e/t_tokkyo_e/pdf/outline_guideline_patents/outline.pdf
+ 
+* Examination Guidelines for Patent and Utility Model in Japan
+https://www.jpo.go.jp/tetuzuki_e/t_tokkyo_e/files_guidelines_e/all_e.pdf
+
+* Examination Handbook for Patent and Utility Model in Japan
+https://www.jpo.go.jp/tetuzuki_e/t_tokkyo_e/files_handbook_sinsa_e/all_e.pdf
+
+* Handbook for PCT International Search and Preliminary Examination in the Japan Patent Office
+https://www.jpo.go.jp/tetuzuki_e/t_tokkyo_e/files_pct_handbook_e/all_e.pdf
+
