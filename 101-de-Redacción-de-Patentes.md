@@ -90,3 +90,7 @@ https://www.jpo.go.jp/tetuzuki_e/t_tokkyo_e/files_handbook_sinsa_e/all_e.pdf
 * Handbook for PCT International Search and Preliminary Examination in the Japan Patent Office
 https://www.jpo.go.jp/tetuzuki_e/t_tokkyo_e/files_pct_handbook_e/all_e.pdf
 
+# Material de la Oficina de Patentes de Estados Unidos
+
+
+# Material de la Oficina de Patentes de Corea del Sur
