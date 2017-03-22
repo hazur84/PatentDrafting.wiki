@@ -9,6 +9,10 @@
 * Ley de Propiedad Industrial (DOF 01-06-2016) http://www.diputados.gob.mx/LeyesBiblio/pdf/50_010616.pdf
 * Reglamento de la Ley de Propiedad Industrial (DOF 16-12-2016) http://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LPI_161216.pdf
 
+
+## Formatos de convenios utilizados por la UNAM
+http://www.abogadogeneral.unam.mx/PDFS/Convenios-en-Materia-de-Propiedad-Industrial.pdf
+
 # Literatura fundamental para la redacción de patentes y demás figuras de propiedad industrial.
 
 La redacción de patentes requiere del dominio de un campo técnico de conocimiento, para el caso de Mecánica, Eléctrica y Biómedica mi recomendación es que se familiarice con la obra de Feynman, su obra está diponible de forma libre albergada por la universidad de Caltech en la siguiente liga: http://www.feynmanlectures.caltech.edu/
