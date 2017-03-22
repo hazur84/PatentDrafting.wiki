@@ -14,7 +14,7 @@
 http://www.abogadogeneral.unam.mx/PDFS/Convenios-en-Materia-de-Propiedad-Industrial.pdf
 
 
-##Directorio de Oficinas de Transferencia de Tecnología
+## Directorio de Oficinas de Transferencia de Tecnología
 http://www.redott.com.mx/work/models/ROTT/Resource/227/directorioredottdiciembre2016.pdf
 
 # Literatura fundamental para la redacción de patentes y demás figuras de propiedad industrial.
