@@ -5,10 +5,12 @@
 * Reglamento del Tratado de Coperación de Patentes (PCT) http://www.wipo.int/treaties/es/registration/pct/
 
 
-# Estudios publicados por la Organización Mundial de Propiedad Intelectual (OMPI)
+## Estudios publicados por la Organización Mundial de Propiedad Intelectual (OMPI)
 Estudios sobre la actividad inventiva
-http://www.wipo.int/edocs/mdocs/scp/es/scp_22/scp_22_3.pdf
+http://www.wipo.int/edocs/mdocs/scp/es/scp_22/scp_22_3.pdf (Español)
+http://www.wipo.int/edocs/mdocs/scp/en/scp_22/scp_22_3.pdf (Inglés)
 http://www.wipo.int/export/sites/www/scp/en/meetings/session_22/comments_received/mexico_es.pdf
+
 
 # Marco Normativo de México
 
