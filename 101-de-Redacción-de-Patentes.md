@@ -4,6 +4,12 @@
 * Convenio de París http://www.wipo.int/treaties/es/ip/paris/
 * Reglamento del Tratado de Coperación de Patentes (PCT) http://www.wipo.int/treaties/es/registration/pct/
 
+
+# Estudios publicados por la Organización Mundial de Propiedad Intelectual (OMPI)
+Estudios sobre la actividad inventiva
+http://www.wipo.int/edocs/mdocs/scp/es/scp_22/scp_22_3.pdf
+http://www.wipo.int/export/sites/www/scp/en/meetings/session_22/comments_received/mexico_es.pdf
+
 # Marco Normativo de México
 
 * Ley de Propiedad Industrial (DOF 01-06-2016) http://www.diputados.gob.mx/LeyesBiblio/pdf/50_010616.pdf
