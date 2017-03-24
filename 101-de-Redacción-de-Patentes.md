@@ -4,6 +4,8 @@
 * Convenio de París http://www.wipo.int/treaties/es/ip/paris/
 * Reglamento del Tratado de Coperación de Patentes (PCT) http://www.wipo.int/treaties/es/registration/pct/
 
+Preguntas frecuentes sobre PCT
+http://www.wipo.int/export/sites/www/pct/es/basic_facts/faqs_about_the_pct.pdf
 
 ## Estudios publicados por la Organización Mundial de Propiedad Intelectual (OMPI)
 Estudios sobre la actividad inventiva
