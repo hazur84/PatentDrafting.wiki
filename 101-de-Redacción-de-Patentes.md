@@ -130,3 +130,13 @@ https://trends.google.com/trends/
 ## Medios de Difusión (Prensa, blogs, revistas digitales, etc.)
 
 http://www.madrimasd.org/
+
+# Métodos para Evaluar la actividad inventiva
+
+1. “Método Problema-Solución” (Problem-Solution Approach). Usado por la EPO.
+1. Pozzoli Spa v BDMO SA & Anor [2007] EWCA Civ 588 (22 June 2007) Reino Unido
+1. “Factores de Graham” (caso Graham et al. v. John Deere Co. of Kansas City et al ., 383 U.S. 1 (1966)) Estados Unidos
+1. “enfoque windsurf” Singapur
+1. “welcome” Autralia
+1. “características distintivas” Rusia
+1. que la invención tenga características técnicas destacadas y constituya un progreso notable respecto del estado de la técnica anterior China
