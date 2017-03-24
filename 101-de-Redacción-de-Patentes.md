@@ -126,3 +126,7 @@ http://211.157.104.77:8080/sipo_EN/search/tabSearch.do?method=init
 
 Google Trends
 https://trends.google.com/trends/
+
+## Medios de Difusión (Prensa, blogs, revistas digitales, etc.)
+
+http://www.madrimasd.org/
