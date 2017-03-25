@@ -13,11 +13,16 @@ http://www.wipo.int/edocs/mdocs/scp/es/scp_22/scp_22_3.pdf (Español)
 http://www.wipo.int/edocs/mdocs/scp/en/scp_22/scp_22_3.pdf (Inglés)
 http://www.wipo.int/export/sites/www/scp/en/meetings/session_22/comments_received/mexico_es.pdf
 
+WIPO INTELLECTUAL PROPERTY HANDBOOK
+http://www.wipo.int/edocs/pubdocs/en/intproperty/489/wipo_pub_489.pdf
 
 # Marco Normativo de México
 
 * Ley de Propiedad Industrial (DOF 01-06-2016) http://www.diputados.gob.mx/LeyesBiblio/pdf/50_010616.pdf
 * Reglamento de la Ley de Propiedad Industrial (DOF 16-12-2016) http://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LPI_161216.pdf
+
+Manual de observancia de los derechos de propiedad intelectual
+http://www.gob.mx/cms/uploads/attachment/file/94515/MANUAL_PROPIEDAD_INTELECTUAL_OBSERVANCIA.pdf
 
 
 ## Formatos de convenios utilizados por la UNAM
