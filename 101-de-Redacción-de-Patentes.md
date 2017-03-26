@@ -32,7 +32,7 @@ http://www.abogadogeneral.unam.mx/PDFS/Convenios-en-Materia-de-Propiedad-Industr
 ## Directorio de Oficinas de Transferencia de Tecnología
 http://www.redott.com.mx/work/models/ROTT/Resource/227/directorioredottdiciembre2016.pdf
 
-# Literatura fundamental para la redacción de patentes y demás figuras de propiedad industrial.
+# Conceptos básicos de física.
 
 La redacción de patentes requiere del dominio de un campo técnico de conocimiento, para el caso de Mecánica, Eléctrica y Biómedica mi recomendación es que se familiarice con la obra de Feynman, su obra está diponible de forma libre albergada por la universidad de Caltech en la siguiente liga: http://www.feynmanlectures.caltech.edu/
 
@@ -147,3 +147,15 @@ http://www.madrimasd.org/
 1. “welcome” Autralia
 1. “características distintivas” Rusia
 1. que la invención tenga características técnicas destacadas y constituya un progreso notable respecto del estado de la técnica anterior China
+
+# Manuales de redacción jurídica
+1. Manual de Redacción de documentos propios de la actividad fiscal (Perú
+www.mpfn.gob.pe/Docs/0/files/publicacion_manual_de_redaccion.pdf
+1. Manual de redacción Jurisdiccional para la primera sala (Suprema Corte de Justicia de la Nación)
+www.teever.gob.mx/files/manual_de_redaccion_jurisdiccional.pdf
+1. Manual de redacción y estilo del Poder Judicial del Estado de Nuevo León
+http://www.pjenl.gob.mx/Publicaciones/Libros/28/docs/28.pdf
+1. MANUAL DE INTRODUCCIÓN A LA PRÁCTICA JURÍDICA
+https://www.researchgate.net/profile/Jose_Joaquin_Alles/publication/240613445_Manual_de_introduccion_a_la_practica_juridica_materiales_de_didactica_juridica_para_universitarios_de_primer_curso_Felix_Fernandez_Navas_Jose_Joaquin_Fernandez_Alles_Cadiz_los_autores_2005_ISBN_84-688/links/0c96052a09514c9b7f000000.pdf
+
+
