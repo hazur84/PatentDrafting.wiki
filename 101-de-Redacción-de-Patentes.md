@@ -135,8 +135,10 @@ Google Trends
 https://trends.google.com/trends/
 
 ## Medios de Difusión (Prensa, blogs, revistas digitales, etc.)
-
+1. Madrimasd - Red de empresas e instituciones relacionadas con la investigación y el desarrollo y la transferencia de ciencia y tecnología.
 http://www.madrimasd.org/
+1. IpWatchDog - Patents, Software Patents, Patent Applications & Patent Law.
+http://www.ipwatchdog.com/
 
 # Métodos para Evaluar la actividad inventiva
 
