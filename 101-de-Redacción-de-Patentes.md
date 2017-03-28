@@ -160,4 +160,8 @@ http://www.pjenl.gob.mx/Publicaciones/Libros/28/docs/28.pdf
 1. MANUAL DE INTRODUCCIÓN A LA PRÁCTICA JURÍDICA
 https://www.researchgate.net/profile/Jose_Joaquin_Alles/publication/240613445_Manual_de_introduccion_a_la_practica_juridica_materiales_de_didactica_juridica_para_universitarios_de_primer_curso_Felix_Fernandez_Navas_Jose_Joaquin_Fernandez_Alles_Cadiz_los_autores_2005_ISBN_84-688/links/0c96052a09514c9b7f000000.pdf
 
+# Material de AIPPI (Association Internationale pour la Protection de la Propriété Intellectuelle)
+
+1. El criterio de patentabilidad de la actividad inventiva / no obviedad
+https://aippi.org/download/commitees/217/GR217spain_es.pdf
 
