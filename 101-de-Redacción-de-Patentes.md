@@ -69,9 +69,9 @@ El método propuesto se compone de los siguientes pasos:
 
    * Espacenet Patent Search https://worldwide.espacenet.com/advancedSearch?locale=en_EP
 
-# Principales oficinas nacionales de Propiedad Intelectual (PI)
+# Foro IP5
 
-El foro conformado por las cinco principales oficinas nacionales de propiedad intelectual en el mundo denominado (IP5) se encarga de proponer mecanismos que mejoren la eficiencia en el proceso de examinación de las patentes. Estas 5 oficinas concentran el 80% de trámites de patentes en el mundo y el 95% de todo el trabajo realizado en virtud del Tratado de Coperación de Patentes (PCT). Los miembros de IP5 son:
+Foro conformado por las principales cuatro oficinas nacionales y una oficina regional de propiedad intelectual en el mundo denominado (IP5) se encarga de proponer mecanismos que mejoren la eficiencia en el proceso de examinación de las patentes. Estas 5 oficinas concentran el 80% de trámites de patentes en el mundo y el 95% de todo el trabajo realizado en virtud del Tratado de Coperación de Patentes (PCT). Los miembros de IP5 son:
 
 * the European Patent Office (EPO) http://www.epo.org/
 * the Japan Patent Office (JPO) http://www.jpo.go.jp/index.htm
