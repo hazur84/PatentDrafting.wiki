@@ -1,3 +1,8 @@
+# Recursos de aprendizaje en línea
+
+1. https://e-courses.epo.org (Cursos impartidos por la Oficina Europea de Patentes)
+
+
 # Marco Normativo Internacional
 
 * Arreglo de Estrasburgo relativo a la Clasificación Internacional de Patentes. http://www.wipo.int/treaties/es/classification/strasbourg/index.html
