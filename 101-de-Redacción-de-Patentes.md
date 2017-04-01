@@ -93,16 +93,12 @@ Authorities as International Searching and International Preliminary Examining A
 1. KR	Korean Intellectual Property Office
 1. RU	Federal Service for Intellectual Property, Patents and Trademarks (Russian Federation)
 1. SE	Swedish Patent and Registration Office
-SG	Intellectual Property Office of Singapore
-TR	Turkish Patent and Trademark Office
-UA	State Intellectual Property Service of Ukraine
-US	United States Patent and Trademark Office (USPTO)
-XN	Nordic Patent Institute
-XV	Visegrad Patent Institute
-
-
-
-
+1. SG	Intellectual Property Office of Singapore
+1. TR	Turkish Patent and Trademark Office
+1. UA	State Intellectual Property Service of Ukraine
+1. US	United States Patent and Trademark Office (USPTO)
+1. XN	Nordic Patent Institute
+1. XV	Visegrad Patent Institute
 
 # Foro IP5
 
