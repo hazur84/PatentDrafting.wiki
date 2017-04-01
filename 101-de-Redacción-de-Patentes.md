@@ -74,24 +74,25 @@ El método propuesto se compone de los siguientes pasos:
 
    * Espacenet Patent Search https://worldwide.espacenet.com/advancedSearch?locale=en_EP
 
-# Administraciones encargadas de la búsqueda internacional y de examen preliminar Authorities as International Searching and International Preliminary Examining Authorities under the PCT (1 abril 2017)
+# Administraciones encargadas de la búsqueda internacional y de examen preliminar 
+Authorities as International Searching and International Preliminary Examining Authorities under the PCT (1 abril 2017)
 
-AT	Austrian Patent Office
-AU	Australian Patent Office
-BR	National Institute of Industrial Property (Brazil)
-CA	Canadian Intellectual Property Office
-CL	National Institute of Industrial Property of Chile
-CN	State Intellectual Property Office of the People's Republic of China
-EG	Egyptian Patent Office
-EP	European Patent Office (EPO)
-ES	Spanish Patent and Trademark Office
-FI	Finnish Patent and Registration Office (PRH)
-IL	Israel Patent Office
-IN	Indian Patent Office
-JP	Japan Patent Office
-KR	Korean Intellectual Property Office
-RU	Federal Service for Intellectual Property, Patents and Trademarks (Russian Federation)
-SE	Swedish Patent and Registration Office
+1. AT	Austrian Patent Office
+1. AU	Australian Patent Office
+1. BR	National Institute of Industrial Property (Brazil)
+1. CA	Canadian Intellectual Property Office
+1. CL	National Institute of Industrial Property of Chile
+1. CN	State Intellectual Property Office of the People's Republic of China
+1. EG	Egyptian Patent Office
+1. EP	European Patent Office (EPO)
+1. ES	Spanish Patent and Trademark Office
+1. FI	Finnish Patent and Registration Office (PRH)
+1. IL	Israel Patent Office
+1. IN	Indian Patent Office
+1. JP	Japan Patent Office
+1. KR	Korean Intellectual Property Office
+1. RU	Federal Service for Intellectual Property, Patents and Trademarks (Russian Federation)
+1. SE	Swedish Patent and Registration Office
 SG	Intellectual Property Office of Singapore
 TR	Turkish Patent and Trademark Office
 UA	State Intellectual Property Service of Ukraine
