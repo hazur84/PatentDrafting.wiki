@@ -74,6 +74,35 @@ El método propuesto se compone de los siguientes pasos:
 
    * Espacenet Patent Search https://worldwide.espacenet.com/advancedSearch?locale=en_EP
 
+# Administraciones encargadas de la búsqueda internacional y de examen preliminar Authorities as International Searching and International Preliminary Examining Authorities under the PCT (1 abril 2017)
+
+AT	Austrian Patent Office
+AU	Australian Patent Office
+BR	National Institute of Industrial Property (Brazil)
+CA	Canadian Intellectual Property Office
+CL	National Institute of Industrial Property of Chile
+CN	State Intellectual Property Office of the People's Republic of China
+EG	Egyptian Patent Office
+EP	European Patent Office (EPO)
+ES	Spanish Patent and Trademark Office
+FI	Finnish Patent and Registration Office (PRH)
+IL	Israel Patent Office
+IN	Indian Patent Office
+JP	Japan Patent Office
+KR	Korean Intellectual Property Office
+RU	Federal Service for Intellectual Property, Patents and Trademarks (Russian Federation)
+SE	Swedish Patent and Registration Office
+SG	Intellectual Property Office of Singapore
+TR	Turkish Patent and Trademark Office
+UA	State Intellectual Property Service of Ukraine
+US	United States Patent and Trademark Office (USPTO)
+XN	Nordic Patent Institute
+XV	Visegrad Patent Institute
+
+
+
+
+
 # Foro IP5
 
 Foro conformado por las principales cuatro oficinas nacionales y una oficina regional de propiedad intelectual en el mundo denominado (IP5) se encarga de proponer mecanismos que mejoren la eficiencia en el proceso de examinación de las patentes. Estas 5 oficinas concentran el 80% de trámites de patentes en el mundo y el 95% de todo el trabajo realizado en virtud del Tratado de Coperación de Patentes (PCT). Los miembros de IP5 son:
