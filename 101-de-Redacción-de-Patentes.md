@@ -200,3 +200,8 @@ https://aippi.org/download/commitees/217/GR217spain_es.pdf
 
 ### Directorio  internacional de despachos de PI
 https://www.quantifyip.com/global-ip-directory/overview.aspx
+
+## Metodologías para realizar invenciones
+
+1. Método MORIC
+http://eprints.uanl.mx/6217/1/Libro%20Modelo%20Moric(5).pdf
