@@ -205,3 +205,6 @@ https://www.quantifyip.com/global-ip-directory/overview.aspx
 
 1. Método MORIC
 http://eprints.uanl.mx/6217/1/Libro%20Modelo%20Moric(5).pdf
+
+# Otros por revisar
+patent site:http://ebooks.narotama.ac.id
