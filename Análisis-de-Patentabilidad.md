@@ -1,9 +1,8 @@
-## Word Frequency Counter
+## Analizadores de textos
+1. Word Frequency Counter
 http://www.textfixer.com/tools/online-word-counter.php
-
-## Phrase Frequency Counter
+1. Phrase Frequency Counter
 http://www.writewords.org.uk/phrase_count.asp
-
-## Text Analyzer
+1. Text Analyzer
 http://textalyser.net/
 
