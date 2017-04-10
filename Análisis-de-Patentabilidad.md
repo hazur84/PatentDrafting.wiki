@@ -14,3 +14,8 @@ https://tone-analyzer-demo.mybluemix.net/
 
 ## Página con varias herramientas para analizar textos
 http://guides.library.duke.edu/c.php?g=289707&p=1930856
+
+## Desarrollo de aplicaciónes para analizar textos.
+http://nealcaren.web.unc.edu/an-introduction-to-text-analysis-with-python-part-1/
+
+
