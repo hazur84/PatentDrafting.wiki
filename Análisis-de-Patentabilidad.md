@@ -25,3 +25,7 @@ http://nealcaren.web.unc.edu/an-introduction-to-text-analysis-with-python-part-1
 ## Software para análsis de patentes
 http://patent2netv2.vlab4u.info/
 
+## Buscadores de patentes
+
+http://www.patentgenius.com/
+
