@@ -9,3 +9,8 @@ http://www.ddginc-usa.com/spanish/text-compare-tool.html
 ## Buscador de articulos usando un texto de referencia
 https://www.jstor.org/analyze/
 
+## Analizador de sentimiento
+https://tone-analyzer-demo.mybluemix.net/
+
+## Página con varias herramientas para analizar textos
+http://guides.library.duke.edu/c.php?g=289707&p=1930856
