@@ -210,4 +210,5 @@ http://eprints.uanl.mx/6217/1/Libro%20Modelo%20Moric(5).pdf
 patent site:http://ebooks.narotama.ac.id
 
 #Para descargar presentaciones sobres los cursos de patentes de la universidad de barcelona
+
 patentes site:www.ub.edu/centredepatents/pdf/
