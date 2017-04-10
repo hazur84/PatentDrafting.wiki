@@ -29,3 +29,4 @@ http://patent2netv2.vlab4u.info/
 
 http://www.patentgenius.com/
 
+http://portal.uspto.gov/pair/PublicPair
