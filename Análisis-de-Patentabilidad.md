@@ -22,4 +22,6 @@ http://tapor.ca/home
 ## Desarrollo de aplicaciónes para analizar textos.
 http://nealcaren.web.unc.edu/an-introduction-to-text-analysis-with-python-part-1/
 
+## Software para análsis de patentes
+http://patent2netv2.vlab4u.info/
 
