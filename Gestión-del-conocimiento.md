@@ -3,5 +3,6 @@
 https://km.nasa.gov/knowledge-toolbox/
 
 ## Software para análisis de textos
-he native Open source, Macintosh Qualitative Research Tool
+The native Open source, Macintosh Qualitative Research Tool
+
 http://tamsys.sourceforge.net/
