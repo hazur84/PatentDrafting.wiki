@@ -23,7 +23,10 @@ http://tapor.ca/home
 http://nealcaren.web.unc.edu/an-introduction-to-text-analysis-with-python-part-1/
 
 ## Software para análsis de patentes
+1. Patent Crawler de uso de libre
 http://patent2netv2.vlab4u.info/
+1. Reportes de patentes automáticos
+http://www.acclaimip.com/automated-patent-analysis-reports/
 
 ## Buscadores de patentes
 
