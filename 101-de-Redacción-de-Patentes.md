@@ -162,6 +162,9 @@ http://www.sipo.gov.cn/zhfwpt/zlsqzn/sczn2010eng.pdf
 ## Buscador de la oficina de patentes de china
 http://211.157.104.77:8080/sipo_EN/search/tabSearch.do?method=init
 
+# Material de la Oficina de Patentes de Chile
+http://www.inapi.cl/portal/publicaciones/608/w3-channel.html
+
 # Vigilancia Tecnológica
 
 Google Trends
